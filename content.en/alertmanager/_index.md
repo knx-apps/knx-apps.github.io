@@ -2,7 +2,7 @@
 title: "Alertmanager App"
 type: docs
 bookCollapseSection: true
-weight: 2
+weight: 12
 ---
 # Alertmanager App
 {{< subpages >}}

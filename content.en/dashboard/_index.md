@@ -2,7 +2,7 @@
 title: "Dashboard App"
 type: docs
 bookCollapseSection: true
-weight: 1
+weight: 11
 ---
 # Dashboard App
 {{< subpages >}}
