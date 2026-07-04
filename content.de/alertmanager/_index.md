@@ -6,7 +6,7 @@ weight: 12
 ---
 # Alertmanager App
 {{< subpages >}}
-dd
+
 ## Installieren der App
 Die App kann über eine **\*.ipk** Datei installiert werden. 
 
