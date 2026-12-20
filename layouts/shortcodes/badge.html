@@ -1,0 +1,5 @@
+{{- $type := .Get "type" | default (.Get "style") | default "secondary" -}}
+{{- $value := .Get "value" | default .Inner -}}
+<span class="book-badge {{ $type }}">
+  <span class="book-badge-value">{{- $value | markdownify -}}</span>
+</span>

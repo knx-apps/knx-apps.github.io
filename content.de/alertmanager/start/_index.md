@@ -7,8 +7,8 @@ bookCollapseSection: false
 # Erste Schritte
 
 ## Zusammenfassung
-Mit der Alertmanager App können Störmeldungen in einer Liste dargestellt werden. Die zuletzt ausgelöste Meldung, wird in der Liste ganz oben angezeigt. Ausgelöste Meldungen werden mit einem blinkenden {{< badge style="danger" value="roten" >}} Hintergrund dargestellt, über einen Button "Quittieren" kann die Störmeldung **quittiert** werden und der Hintergrund wird {{< badge style="warning" value="orange" >}} dargestellt. Eine quittierte Störmeldung, wird solange in der Liste angezeigt, bis diese behoben wurde und sich der Wert des KNX Datenpunktes ändert.  
-Wenn eine ausgelöste Meldung von selbst wieder zurückgesetzt wird, so wird diese in der Liste mit einem {{< badge style="success" value="grünen" >}} Hintergrund dargestellt. Mit einem Klick auf den quittieren Button verschwindet die Meldung dann aus der Störmeldeliste.
+Mit der Alertmanager App können Störmeldungen in einer Liste dargestellt werden. Die zuletzt ausgelöste Meldung, wird in der Liste ganz oben angezeigt. Ausgelöste Meldungen werden mit einem blinkenden {{< badge type="danger" >}}roten{{< /badge >}} Hintergrund dargestellt, über einen Button "Quittieren" kann die Störmeldung **quittiert** werden und der Hintergrund wird {{< badge type="warning" >}}orange{{< /badge >}} dargestellt. Eine quittierte Störmeldung, wird solange in der Liste angezeigt, bis diese behoben wurde und sich der Wert des KNX Datenpunktes ändert.  
+Wenn eine ausgelöste Meldung von selbst wieder zurückgesetzt wird, so wird diese in der Liste mit einem {{< badge type="success" >}}grünen{{< /badge >}} Hintergrund dargestellt. Mit einem Klick auf den quittieren Button verschwindet die Meldung dann aus der Störmeldeliste.
 
 Anbei ein Beispiel, wie eine fertige Störmeldeliste aussehen könnte.
 

@@ -5,7 +5,7 @@ weight: 3
 bookCollapseSection: false
 ---
 # Störmeldung quittieren
-Eine Störmeldung, kann über den Button **quittieren** quittiert werden, dies führt dazu, dass diese nicht mehr {{< badge style="danger" value="rot blinkend" >}} angezeigt wird, sondern nur noch mit einem {{< badge style="warning" value="orange" >}} hinterlegten Hintergrund. Alternativ kann eine Störmeldung mit einem **event** Skript mit der Funktion `ackAlert()` quittiert werden.
+Eine Störmeldung, kann über den Button **quittieren** quittiert werden, dies führt dazu, dass diese nicht mehr {{< badge type="danger" >}}rot blinkend{{< /badge >}} angezeigt wird, sondern nur noch mit einem {{< badge type="warning" >}}orange{{< /badge >}} hinterlegten Hintergrund. Alternativ kann eine Störmeldung mit einem **event** Skript mit der Funktion `ackAlert()` quittiert werden.
 
 ## ackAlert(list, addr)
 
